@@ -1,0 +1,77 @@
+.dark_mode {
+  display: inline-flex;
+  margin: 0;
+}
+
+.dark_mode_label {
+  width: 37px;
+  height: 20px;
+  display: block;
+  position: relative;
+  border: 1px solid #ca6f9d;
+  border-radius: 0;
+  background: #21151e;
+  cursor: pointer;
+  box-shadow: inset 1px 1px #08060a, 1px 1px #3a182c;
+}
+
+.dark_mode_label::after {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  border: 1px solid #fff0f8;
+  border-radius: 0;
+  background: linear-gradient(145deg, #fff, #ff8ac2);
+  box-shadow: 1px 1px #622645;
+  content: "";
+  transition: left 160ms ease;
+}
+
+.dark_mode_input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.dark_mode_input:checked + .dark_mode_label {
+  border-color: #ffacd7;
+  background: linear-gradient(90deg, #54243f, #a6356c);
+}
+
+.dark_mode_input:checked + .dark_mode_label::after {
+  left: 19px;
+}
+
+.dark_mode_label svg {
+  width: 10px;
+  position: absolute;
+  top: 4px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.dark_mode_label svg.sun {
+  left: 4px;
+  fill: #fff3fa;
+}
+
+.dark_mode_label svg.moon {
+  left: 23px;
+  fill: #c890ae;
+}
+
+.dark_mode_input:checked + .dark_mode_label svg.sun {
+  fill: #d3a9bc;
+}
+
+.dark_mode_input:checked + .dark_mode_label svg.moon {
+  fill: #fff;
+}
+
+.dark_mode_input:focus-visible + .dark_mode_label {
+  outline: 2px solid #ff77bc;
+  outline-offset: 2px;
+}

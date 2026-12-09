@@ -1,0 +1,337 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 10px 12px 0;
+  background: var(--canvas);
+}
+
+.navbar_top {
+  min-height: 57px;
+  display: grid;
+  grid-template-columns: minmax(170px, 0.9fr) minmax(270px, 1.5fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 0 2px 9px;
+}
+
+.navbar_brand {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.navbar_brand:hover {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.brand_mark {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  flex: 0 0 35px;
+  place-items: center;
+  border: 1px solid #fff0f8;
+  background: linear-gradient(145deg, #ffacd7, #e05297 70%, #9f3970);
+  color: #fff;
+  font-size: 23px;
+  line-height: 1;
+  text-shadow: 1px 1px #8f285f;
+  box-shadow: inset 1px 1px rgba(255, 255, 255, 0.7), 2px 2px #552038;
+}
+
+.brand_copy {
+  min-width: 0;
+  display: grid;
+  line-height: 1.1;
+}
+
+.brand_copy strong {
+  color: #ff91c9;
+  font-family: "Courier New", monospace;
+  font-size: 19px;
+  letter-spacing: -1px;
+  text-shadow: 1px 1px #5d1d43, 0 0 10px rgba(255, 102, 178, 0.35);
+}
+
+.brand_copy small {
+  margin-top: 4px;
+  color: var(--muted-color);
+  font-family: "Courier New", monospace;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.navbar_search {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-color);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.navbar_search label {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.navbar_search input {
+  width: 100%;
+  min-width: 70px;
+  height: 27px;
+  padding: 4px 7px;
+  border: 1px solid #c975a1;
+  border-radius: 0;
+  background: #100b13;
+  color: #fff;
+  font-size: 11px;
+  box-shadow: inset 1px 1px 3px #000;
+}
+
+.navbar_search input::placeholder {
+  color: #b89aa9;
+}
+
+.search_clear {
+  margin-left: -29px;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.search_submit,
+.navbar_home {
+  min-height: 27px;
+  padding: 4px 10px;
+  border: 1px solid #ffbadd;
+  border-radius: 0;
+  background: linear-gradient(#ff91c8, #e05297 55%, #bb3c7c);
+  color: #fff;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 700;
+  text-shadow: 1px 1px #8d2b5b;
+  box-shadow: inset 1px 1px rgba(255, 255, 255, 0.45), 2px 2px #4d1f39;
+}
+
+.search_submit:active,
+.navbar_home:active {
+  transform: translate(1px, 1px);
+  box-shadow: inset 1px 1px rgba(255, 255, 255, 0.35), 1px 1px #4d1f39;
+}
+
+.navbar_actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.favorites_nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffc2e0;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.favorites_nav > span:first-child {
+  color: #ff79bd;
+  font-size: 15px;
+}
+
+.favorites_count {
+  min-width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  padding: 0 4px;
+  border: 1px solid #ffbadd;
+  background: #6d254a;
+  color: #fff;
+  font-family: "Courier New", monospace;
+  font-size: 9px;
+}
+
+.sparkle_toggle {
+  padding: 3px 5px;
+  border: 1px solid rgba(255, 119, 188, 0.48);
+  border-radius: 0;
+  background: rgba(91, 40, 70, 0.5);
+  color: #d3b9c9;
+  cursor: pointer;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.sparkle_toggle span {
+  font-size: 9px;
+}
+
+.sparkle_toggle.is_active {
+  border-color: #ffbadd;
+  background: #e05297;
+  color: #fff;
+  box-shadow: 0 0 9px rgba(255, 102, 178, 0.55);
+}
+
+.mobile_menu_toggle {
+  display: none;
+  width: 30px;
+  height: 27px;
+  border: 1px solid #ffbadd;
+  border-radius: 0;
+  background: #e05297;
+  color: white;
+  cursor: pointer;
+}
+
+.navbar_links {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #ff9ccc;
+  background: linear-gradient(180deg, #ff78b8, #e05297 58%, #bb3c7c);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.55), 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.navbar_links > a {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 8px clamp(7px, 1.35vw, 14px);
+  color: #fff;
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  text-shadow: 1px 1px #8f285f;
+  white-space: nowrap;
+}
+
+.navbar_links > a + a {
+  border-left: 1px solid rgba(255, 222, 239, 0.62);
+}
+
+.navbar_links > a:hover {
+  background: rgba(101, 28, 67, 0.3);
+  color: #fff;
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .navbar_top {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand actions"
+      "search search";
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+
+  .navbar_brand {
+    grid-area: brand;
+  }
+
+  .navbar_search {
+    grid-area: search;
+  }
+
+  .navbar_actions {
+    grid-area: actions;
+  }
+
+  .navbar_links {
+    display: none;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .navbar_links.menu_open {
+    display: flex;
+  }
+
+  .navbar_links > a {
+    flex: 1 0 24%;
+    min-height: 32px;
+    padding: 7px 4px;
+    border-bottom: 1px solid rgba(255, 222, 239, 0.36);
+  }
+
+  .navbar_links > a + a {
+    border-left: 0;
+  }
+
+  .mobile_menu_toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 460px) {
+  .navbar {
+    padding-right: 7px;
+    padding-left: 7px;
+  }
+
+  .navbar_top {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px;
+  }
+
+  .brand_copy strong {
+    font-size: 17px;
+  }
+
+  .brand_copy small {
+    font-size: 7px;
+  }
+
+  .navbar_actions {
+    gap: 4px;
+  }
+
+  .favorites_nav_label,
+  .sparkle_toggle span {
+    display: none;
+  }
+
+  .sparkle_toggle {
+    width: 25px;
+    height: 23px;
+    padding: 2px;
+  }
+
+  .navbar_search label {
+    font-size: 9px;
+  }
+
+  .navbar_search input {
+    min-width: 0;
+  }
+
+  .search_submit {
+    padding: 4px 7px;
+  }
+}
+
+[data-theme="light"] .navbar {
+  background: var(--canvas);
+}
+
+[data-theme="light"] .navbar_search input {
+  background: #fff;
+  color: #311a2c;
+}
