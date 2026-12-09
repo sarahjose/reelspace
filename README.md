@@ -1,16 +1,61 @@
-# React + Vite
+# 🎬 ReelSpace
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Discover movies. Explore stories. Find your next favourite watch.**
 
-Currently, two official plugins are available:
+ReelSpace is a movie discovery website built with React, designed to help users explore trending movies, discover films, and learn more about their favourite titles.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Browse movies and discover new releases.
+- Explore trending and popular movies.
+- View movie details.
+- Search for movies.
+- Responsive user interface.
+- Dark-themed movie browsing experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- CSS
+- Vite
+- TMDB API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sarahjose/reelspace.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd reelspace
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+## 🔑 API Configuration
+
+This project uses the TMDB API.
+
+Create a `.env` file and add your API key using the environment variable name expected by your application.
+
+Do not commit your API key to GitHub.
+
+## 👩‍💻 Developer
+
+Developed by Sarah.
+
